@@ -1,0 +1,25 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>Projects</title>
+    </head>
+    <body>
+        <h1><u>Future Projects</u></h1>
+        <p>
+            <ul>
+                <li>
+                    Eating more
+                </li>
+                <li>
+                    Sleeping more
+                </li>
+                <li>
+                    chilling out more
+                </li>
+                <li>Doing my Master Thesis</li>
+                <li>Starting a new Master in Digital Humanities</li>
+            </ul>
+        </p>
+        <p><a href="Homepage" target="_blank">Return to Homepage</a></p>
+    </body>
+</html>

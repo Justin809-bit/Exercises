@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title> Homepage</title>
+    </head>
+    <body>
+        <h1 style="color: crimson;"> This is my Website <br> And mine alone </h1>
+        
+         
+        <p>But why is it my Website <br>
+        why do I alone have a claim to this website? <br>
+    Shouldn't everybody have a right for this Website?</p>
+    <h2 style="color: darkred;"> No</h2>
+        <p>Here are the following reasons why not</p>
+        <ol>
+            <li>I created this Website</li>
+            <li>you did not create it</li>
+            <li> Ergo it is my Website</li>
+        </ol>
+        <p><a href="Impressum" target="_blank">Impressum</a></p>
+        <p><a href="Projects" target="_blank">Projects</a></p>
+    <button onclick="alert('Why did you click me? Why do you not listen to me? Shame on you!')">Do not click me!</button>
+    </body>
+</html>
